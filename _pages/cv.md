@@ -56,5 +56,6 @@ Skills
 Funding
 ======
 * SCAT研究奨励金(2026 - now)
-* JST SPRINGプログラム(Declined)
 * 国際学会参加費助成金 (University of Toyama, 2026)
+* Full Tuition Exemption for Outstanding Students, University of Toyama (Fall 2026)
+* JST SPRINGプログラム(Declined)
