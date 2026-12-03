@@ -1,0 +1,17 @@
+{% include base_path %}
+<section class="motion-banner motion-editorial" aria-label="Research theme">
+<div class="motion-editorial__copy">
+<span class="motion-banner__eyebrow">HUMAN-CENTERED AI / MOTION RESEARCH</span>
+<strong>Motion <i>&amp;</i><br>Meaning.</strong>
+<p>Understanding human movement through skeleton representations, emotion recognition and multimodal learning.</p>
+<div class="motion-editorial__rule"></div>
+</div>
+<figure class="motion-editorial__figure">
+<div class="motion-editorial__poses">
+{% for i in (1..5) %}
+<img src="{{ base_path }}/images/motion/pose-{{ i }}.png" alt="Human motion visualization {{ i }}">
+{% endfor %}
+</div>
+<figcaption>HUMAN MOVEMENT / SKELETON REPRESENTATIONS</figcaption>
+</figure>
+</section>

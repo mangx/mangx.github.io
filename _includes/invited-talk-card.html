@@ -1,0 +1,7 @@
+{% comment %}Optional reusable card for verified invited talks. Do not insert sample talks as actual records.{% endcomment %}
+<div class="invited-talk-card">
+  {% if include.date %}<time>{{ include.date | escape }}</time>{% endif %}
+  <strong>{{ include.title | escape }}</strong>
+  {% if include.venue %}<div>{{ include.venue | escape }}</div>{% endif %}
+  {% if include.url %}<a href="{{ include.url | escape }}">Details</a>{% endif %}
+</div>
