@@ -57,10 +57,7 @@ massive raw data and practical agricultural insights.</p>
   <h2>News</h2>
 </header>
 
-<div class="award-card">
-  <time datetime="2026-11">2026/11</time>
-  <span class="news-copy" data-i18n="news_iwait">Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.</span>
-</div>
+
 
 <div class="award-card">
   <time datetime="2026-11">2026/11</time>
@@ -75,6 +72,11 @@ massive raw data and practical agricultural insights.</p>
 <div class="award-card">
   <time datetime="2026-10">2026/10</time>
   <span class="news-copy" data-i18n="news_promodd">Our preprint, ProMoDD, is now available on arXiv.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-11">2026/9</time>
+  <span class="news-copy" data-i18n="news_iwait">Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.</span>
 </div>
 
 <div class="award-card">
