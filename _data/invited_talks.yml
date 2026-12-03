@@ -1,0 +1,6 @@
+# Add only verified records. Optional fields: date, venue, url.
+# - title: "Your invited talk title"
+#   date: "YYYY-MM-DD"
+#   venue: "Host institution"
+#   url: "https://..."
+[]
