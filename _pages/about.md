@@ -50,12 +50,50 @@ massive raw data and practical agricultural insights.</p>
 
 {% include research-map.html %}
 
-<section class="home-news">
-<header class="editorial-heading"><span>RECENT UPDATES</span><h2>News</h2></header>
 
-<div class="award-card"><time datetime="2026-06-20">2026/06/20</time><span class="news-copy">Our paper received the <a href="https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards:~:text=and%20Haoran%20Xie-,Short%20Paper%20Award,-Human%20Action%20Recognition" target="_blank">Short Paper Award</a> at NICOGRAPH International 2026.</span></div>
+<section class="home-news">
+<header class="editorial-heading">
+  <span>RECENT UPDATES</span>
+  <h2>News</h2>
+</header>
+
+<div class="award-card">
+  <time datetime="2026-11">2026/11</time>
+  <span class="news-copy" data-i18n="news_iwait">Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-11">2026/11</time>
+  <span class="news-copy" data-i18n="news_tuition">Awarded a Full Tuition Exemption for Outstanding Students by the University of Toyama.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-10">2026/10</time>
+  <span class="news-copy" data-i18n="news_travel">Awarded an International Conference Travel Grant by the University of Toyama.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-10">2026/10</time>
+  <span class="news-copy" data-i18n="news_promodd">Our preprint, ProMoDD, is now available on arXiv.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-06-20">2026/06/20</time>
+  <span class="news-copy">Our paper received the <a href="https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards:~:text=and%20Haoran%20Xie-,Short%20Paper%20Award,-Human%20Action%20Recognition" target="_blank">Short Paper Award</a> at NICOGRAPH International 2026.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-04">2026/04</time>
+  <span class="news-copy" data-i18n="news_scat">Awarded the SCAT Research Encouragement Grant.</span>
+</div>
+
+<div class="award-card">
+  <time datetime="2026-04">2026/04</time>
+  <span class="news-copy" data-i18n="news_phd">Started my Ph.D. studies at the University of Toyama.</span>
+</div>
 
 </section>
+
 
 {% if site.data.invited_talks.size > 0 %}
 <h2 id="invited-talks">Invited talks</h2>
