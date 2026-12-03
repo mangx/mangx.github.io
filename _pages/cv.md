@@ -35,23 +35,27 @@ Work experience
   
 Achievements
 ======
-* Selected as a Student Award Candidate, IWAIT 2027
-* Short Paper Award, NICOGRAPH International 2026
-* Third Prize of the 11th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition (Agricultural Science Specialized Competition), April 2024
-* Winner Award of National Artificial Intelligence Application Scenario Innovation Challenge, December 2023
-* First prize of the 10th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition, April 2023
-* Grand Prize of the 10th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition (Agricultural Science Specialized Competition), April 2023
+
+<div class="award-card">Selected as a Student Award Candidate, IWAIT 2027</div>
+<div class="award-card">Short Paper Award, NICOGRAPH International 2026</div>
+
+<div class="award-card">Third Prize of the 11th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition (Agricultural Science Specialized Competition), April 2024</div>
+<div class="award-card">Winner Award of National Artificial Intelligence Application Scenario Innovation Challenge, December 2023</div>
+<div class="award-card">First prize of the 10th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition, April 2023</div>
+<div class="award-card">Grand Prize of the 10th “Sharing Cup” Science and Technology Resources Sharing Service Innovation Competition (Agricultural Science Specialized Competition), April 2023</div>
 
 Skills
 ======
-* Programming Languages
-  * Python
-  * HTML/CSS
-  * JavaScript
-* Language
-  * Chinese
-  * English
-  * Japanese (N1)
+<div class="skill-groups">
+<section>
+<h3>Programming Languages</h3>
+<ul class="skill-pills"><li>Python</li><li>HTML/CSS</li><li>JavaScript</li></ul>
+</section>
+<section>
+<h3>Language</h3>
+<ul class="skill-pills skill-pills--berry"><li>Chinese</li><li>English</li><li>Japanese (N1)</li></ul>
+</section>
+</div>
  
 Funding
 ======
