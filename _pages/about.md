@@ -78,7 +78,7 @@ massive raw data and practical agricultural insights.</p>
 </div>
 
 <div class="award-card">
-  <time datetime="2026-06-20">2026/06/20</time>
+  <time datetime="2026-06">2026/06</time>
   <span class="news-copy">Our paper received the <a href="https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards:~:text=and%20Haoran%20Xie-,Short%20Paper%20Award,-Human%20Action%20Recognition" target="_blank">Short Paper Award</a> at NICOGRAPH International 2026.</span>
 </div>
 
