@@ -1,6 +1,42 @@
 (() => {
   'use strict';
   const translations = {
+        news_iwait: [
+      'Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.',
+      '我们的论文被 IWAIT 2027 接收，并入选学生奖候选。',
+      '論文がIWAIT 2027に採択され、学生賞候補に選出されました。'
+    ],
+
+    news_tuition: [
+      'Awarded a Full Tuition Exemption for Outstanding Students by the University of Toyama.',
+      '获得富山大学卓越学生全额学费减免。',
+      '富山大学の令和8年度「卓越した学生に対する授業料免除」に採択されました。'
+    ],
+
+    news_travel: [
+      'Awarded an International Conference Travel Grant by the University of Toyama.',
+      '获得富山大学国际学会参加费用资助。',
+      '富山大学の令和8年度「国際学会参加費助成金」に採択されました。'
+    ],
+
+    news_promodd: [
+      'Our preprint, ProMoDD, is now available on arXiv.',
+      '我们的预印本 ProMoDD 已在 arXiv 发布。',
+      'プレプリント「ProMoDD」をarXivで公開しました。'
+    ],
+
+    news_scat: [
+      'Awarded the SCAT Research Encouragement Grant.',
+      '获得 SCAT 研究奖励金。',
+      'SCAT研究奨励金に採択されました。'
+    ],
+
+    news_phd: [
+      'Started my Ph.D. studies at the University of Toyama.',
+      '在富山大学正式开始博士阶段学习。',
+      '富山大学の博士後期課程に進学しました。'
+    ],
+    
     research_framework:['RESEARCH FRAMEWORK','研究体系','研究体系'],
     research_map:['Research map','研究方向地图','研究マップ'],
     core_label:['CORE RESEARCH','核心研究','研究の中心'],
