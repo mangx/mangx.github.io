@@ -75,7 +75,7 @@ massive raw data and practical agricultural insights.</p>
 </div>
 
 <div class="award-card">
-  <time datetime="2026-11">2026/09</time>
+  <time datetime="2026-09">2026/09</time>
   <span class="news-copy" data-i18n="news_iwait">Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.</span>
 </div>
 
