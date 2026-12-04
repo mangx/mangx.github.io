@@ -103,7 +103,11 @@
     }
   });
   const paragraphs=[...document.querySelectorAll('.home-about p')].map((e,i)=>({element:e,html:e.innerHTML,row:about[i]}));
-  const news=document.querySelector('.news-copy'); const newsOriginal=news?.innerHTML;
+  const news = document.querySelector(
+  '.home-news .news-copy:not([data-i18n])'
+);
+
+const newsOriginal = news?.innerHTML;
   function renderMap(){
     const title=document.getElementById('map-topic-title'),detail=document.getElementById('map-topic-detail');
     if(!title||!detail)return;
