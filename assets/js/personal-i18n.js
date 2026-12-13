@@ -1,7 +1,13 @@
 (() => {
   'use strict';
   const translations = {
-        news_iwait: [
+      news_tohoku: [
+        'Visited the Research Institute of Electrical Communication (RIEC), Tohoku University, for an invited talk and research discussions.',
+        '赴东北大学电气通信研究所（RIEC）进行学术访问，并开展受邀报告与研究交流。',
+        '東北大学電気通信研究所（RIEC）を訪問し、招待講演および研究交流を行いました。'
+      ],
+    
+      news_iwait: [
       'Our paper was accepted at IWAIT 2027 and selected as a Student Award Candidate.',
       '我们的论文被 IWAIT 2027 接收，并入选学生奖候选。',
       '論文がIWAIT 2027に採択され、学生賞候補に選出されました。'
