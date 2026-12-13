@@ -57,6 +57,10 @@ massive raw data and practical agricultural insights.</p>
   <h2>News</h2>
 </header>
 
+<div class="award-card">
+  <time datetime="2026-12">2026/12</time>
+  <span class="news-copy" data-i18n="news_tohoku">Visited the Research Institute of Electrical Communication (RIEC), Tohoku University, for an invited talk and research discussions.</span>
+</div>
 
 
 <div class="award-card">
